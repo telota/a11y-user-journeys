@@ -1,4 +1,4 @@
-# a11y-journeys
+# a11y-user-journeys
 
 A small accessibility testing tool driven by declarative YAML "user journeys", combining [Playwright](https://playwright.dev/) with [axe-core](https://github.com/dequelabs/axe-core).
 
