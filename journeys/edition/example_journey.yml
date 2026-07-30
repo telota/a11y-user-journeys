@@ -1,0 +1,22 @@
+user_journey: Tastaturnavigation
+edition: edition
+description: "Startseite öffnen, ein Element anklicken, Fokus prüfen"
+base_url: https://www.jeanpaul-edition.de
+
+steps:
+  - name: Startseite öffnen
+    action: goto
+    path: /
+    label: "Navigation"
+    checks: [axe_scan]
+
+  - name: Per Tastatur durchs Menü tabben
+    action: keyboard_tab_sequence
+    times: 3
+    label: "Tabbing"
+    checks: [axe_scan, check_focus]
+
+  - name: Fokussiertes Element anklicken
+    action: keyboard_enter
+    label: "Enter"
+    checks: [axe_scan, check_focus]

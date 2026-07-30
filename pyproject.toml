@@ -1,0 +1,15 @@
+[project]
+name = "a11y-journeys"
+version = "0.1.0"
+description = "A11y-Test-Tool auf Basis deklarativer YAML-User-Journeys (Playwright + axe-core)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.44",
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "axe-playwright-python>=0.1.4",
+]
+
+[tool.uv]
+package = false
